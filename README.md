@@ -1,6 +1,6 @@
-# Simple Reader privacy policy
+# Barepage (formerly Simple Reader) privacy policy
 
-The privacy policy for the Simple Reader Android app, published at
+The privacy policy for the Barepage (formerly Simple Reader) Android app, published at
 https://ngjhd.github.io/simple-reader-privacy/
 
 To change it, edit `index.html` (and its "Last updated" date) and push;
